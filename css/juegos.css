@@ -1,0 +1,66 @@
+h1{
+ color: rgb(255, 127, 229);   
+ font-size: 45px;
+ font-family: 'Courier New', Courier, monospace;
+}
+h2{
+  color: rgb(112, 188, 193); 
+  font-size: 35px; 
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+h3{
+color: rgb(182, 141, 220);  
+font-size: 30px;  
+font-family: 'Times New Roman', Times, serif;
+}
+p{
+  color: rgb(65, 4, 82);  
+  font-size: 20px;
+  font-family: 'Times New Roman', Times, serif;
+}
+img{
+    width: 350px;
+    height: 250px;
+    margin: 20px;
+    align-items: center;
+    border-radius: 15px;
+    border: 10px dotted #15a8d8;
+}
+body{
+background: url(../imagenes/fondo\ juegos.png);
+background-repeat: no-repeat;
+background-position: center;
+background-attachment: fixed;
+
+
+}
+div{
+    width: 75%;
+    background: #d45bb2;
+    margin: 35px;
+    padding: 15px;
+    border: 5px solid #6ecbdc;
+}
+a{
+  font-size: 30px; 
+  text-align: none; 
+  margin: 20px;
+  background: #cdb1df;
+  padding: 15px;
+  display: inline-block;
+  color: #5edac9;
+  box-shadow: 8px 8px 8px #7F09C8;
+
+}
+a:hover{
+    box-shadow:  4px 4px 4px #ad9db8;
+    background: #87c5bd;
+    color: #7E63F8;
+}
+a :active{
+box-shadow:none;
+background: #83dace;
+color: #141414;
+
+
+}
